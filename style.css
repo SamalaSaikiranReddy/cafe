@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: black;
+    color: white;
+    padding: 25px;
+    position: fixed;
+    top:0;
+    z-index: 2;
+    width: 100%;
+
+}
+.head img {
+    width: 99em;
+    height: 500px;
+    position: relative;
+    top: 60px;
+    z-index: 0;
+
+}
+.head h1 {
+    position: absolute;
+    top: 290px;
+    left: 600px;
+    font-size: 50px;
+    color: white;
+}
+.head p {
+    position: absolute;
+    right: 40px;
+    top: 530px;
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+}
+.head h3 {
+    position: absolute;
+    left: 10px;
+    top: 530px;
+    color: white;
+}
+.main, .menu, .contact {
+    margin: 40px 300px;
+}
+.main h1 {
+    color: white;
+    background-color: black;
+    text-align: center;
+    margin: 90px 180px 30px;
+    padding: 5px;
+}
+main.p{
+    font-size: 20px;
+    margin: 30px 0px;
+}
+.sub {
+    background-color: rgba(red, green, blue, alpha);
+    padding: 3px;
+    margin-bottom: 10px;
+    border-left: 2px;
+}
+.main img {
+    width:750px
+
+}
+.menu {
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px black;
+    padding: 20px;
+}
+.menu h2{
+    color: white;
+    background-color: black;
+    text-align: center;
+    margin: 40px 100px;
+    padding: 5px;
+}
+.menu h3{
+    padding: 30px;
+    color: rgb(1,17,56);
+}
+.menu h4{
+    font-size: 20px;
+    margin: 20px 0px;
+}
+.menu p{
+    color: gray;
+    font-size: 20px;
+    margin-bottom: 45px;
+}
+#coffe {
+    width: 750px;
+    margin: 10px 310px;
+}
+.contact h1{
+    color: white;
+    background-color: black;
+    text-align: center;
+    margin: 40px 100px;
+    padding: 5px;
+}
+.contact p{
+    font-size: 20px;
+    margin: 30px 15px;
+}
+.contact #map {
+    width: 750px;
+    margin: 5px 20px 30px;
+}
+.contact input{
+    padding: 15px;
+    width: 100%;
+    font-size: 18px;
+    margin-bottom: 30px;
+    border-radius: 2px;
+}
+.contact input[type="submit"]{
+    background-color: black;
+    color: white;
+    width: 180px;
+    font-size: 15px;
+}
+.footer {
+    background-color: black;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 10px;
+}
